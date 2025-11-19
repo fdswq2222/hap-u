@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senin İçin ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ff8da1, #ffbfd1);
+            color: white;
+            text-align: center;
+        }
+
+        #startBtn {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            color: #ff4e70;
+            padding: 20px 40px;
+            border-radius: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        header {
+            padding: 80px 20px;
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        .message-section {
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.15);
+            margin: 20px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            font-size: 22px;
+            line-height: 1.6;
+        }
+
+        .gallery {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 260px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            padding: 30px;
+            margin-top: 40px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="startBtn">Siteye Başla ❤️</button>
+
+    <audio id="music" loop>
+        <source src="Yalın - Her Şey Sensin (Official Video).mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        ❤️ Senin İçin Hazırladım Aşkım ❤️
+    </header>
+
+    <div class="message-section">
+        Seninle her şey çok daha güzel…  
+        <br><br>
+        Bu küçük siteyi senin için hazırladım çünkü seni düşündükçe yüzümde bir gülümseme beliriyor.  
+        <br><br>
+        Seni çok seviyorum ❤️
+    </div>
+
+    <div class="gallery">
+        <img src="sswq.jpg" alt="Foto 1">
+        <img src="Screenshot_20251005_184234_WhatsApp.jpg" alt="Foto 2">
+        <img src="qweq12.jpg" alt="Foto 3">
+    </div>
+
+    <footer>
+        © 2025 | Sadece Sana Özel ❤️
+    </footer>
+
+    <script>
+        const btn = document.getElementById("startBtn");
+        const music = document.getElementById("music");
+
+        btn.addEventListener("click", () => {
+            music.play();   // 🔥 butona basılınca müzik başlar
+            btn.style.display = "none";  // buton kaybolur
+        });
+    </script>
+
+</body>
+</html>
